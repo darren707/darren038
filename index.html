@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAAS 娜絲｜口碑操作提案（討論版）</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap');
+:root{
+--ink:#2B2B2E;--ink2:#4A4742;--ink3:#1F1F22;
+--acc:#B5946A;--acc2:#C9A878;--accd:#8C7350;
+--soft:#EFE6DA;--softer:#F7F1E9;--line:#E2D7C8;--muted:#9D9285;
+--red:#B0564C;--grn:#6E8B6A;--org:#C08A4A;--teal:#6E8E8C;
+--bg:#EEE6DB;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Noto Sans TC',sans-serif;background:var(--bg);color:var(--ink2);font-size:13px;line-height:1.65;}
+@media print{body{background:white;font-size:11px;}.page{box-shadow:none!important;margin-bottom:0!important;page-break-after:always;border-radius:0!important;}.page:last-child{page-break-after:avoid;}}
+.wrap{max-width:900px;margin:0 auto;padding:20px 14px 40px;}
+.page{background:#FFFDFA;border-radius:6px;box-shadow:0 4px 24px rgba(90,70,45,.12);margin-bottom:28px;overflow:hidden;}
+/* serif wordmark */
+.wm{font-family:'Noto Serif TC',serif;font-weight:900;letter-spacing:3px;}
+.wm i{font-style:normal;font-weight:700;}
+/* COVER */
+.cv-stripe{background:var(--acc);height:6px;}
+.cv-hero{background:#FFFDFA;padding:44px 52px 34px;display:flex;align-items:flex-start;justify-content:space-between;gap:32px;}
+.cv-rule{width:46px;height:3px;background:var(--acc);border-radius:2px;margin-bottom:16px;}
+.cv-eye{color:var(--accd);font-size:10px;font-weight:700;letter-spacing:4px;text-transform:uppercase;margin-bottom:14px;}
+.cv-h1{font-family:'Noto Serif TC',serif;color:var(--ink3);font-size:29px;font-weight:900;line-height:1.25;margin-bottom:12px;}
+.cv-h1 span{color:var(--accd);}
+.cv-sub{color:var(--muted);font-size:12.5px;line-height:1.8;}
+.cv-la{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0;text-align:right;}
+.cv-mark{font-family:'Noto Serif TC',serif;font-weight:900;font-size:34px;letter-spacing:5px;color:var(--ink);line-height:1;}
+.cv-mark .zh{display:block;font-size:15px;letter-spacing:8px;color:var(--accd);margin-top:6px;font-weight:700;}
+.cv-tag{font-size:9.5px;color:var(--muted);letter-spacing:2px;margin-top:6px;}
+.cv-band{background:var(--ink);padding:22px 52px;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;}
+.cv-st{text-align:center;padding:10px 4px;border-right:1px solid rgba(255,255,255,.12);}
+.cv-st:last-child{border-right:none;}
+.stn{font-family:'Noto Serif TC',serif;font-size:25px;font-weight:900;color:var(--acc2);line-height:1;}
+.stu{font-size:9px;color:rgba(255,255,255,.7);}
+.stl{font-size:9px;color:rgba(255,255,255,.45);margin-top:4px;line-height:1.4;}
+.cv-meta{background:var(--softer);padding:20px 52px;display:grid;grid-template-columns:repeat(2,1fr);gap:11px 32px;border-top:1px solid var(--line);}
+.cv-mi{font-size:11px;color:var(--muted);}
+.cv-mi b{color:var(--ink);display:block;font-size:11.5px;margin-top:2px;font-weight:700;}
+.cv-foot{background:var(--ink);padding:12px 52px;display:flex;justify-content:space-between;align-items:center;}
+.cv-foot p{font-size:10px;color:rgba(255,255,255,.4);}
+/* PAGE CHROME */
+.ph{background:var(--ink);padding:10px 28px;display:flex;justify-content:space-between;align-items:center;}
+.ph span{font-size:10px;color:rgba(255,255,255,.5);letter-spacing:1px;}
+.ph .hwm{color:#FFFDFA;font-size:12px;letter-spacing:3px;}
+.ph .hwm i{color:var(--acc2);}
+.pf{background:var(--softer);border-top:1px solid var(--line);padding:7px 28px;text-align:center;font-size:10px;color:var(--muted);}
+.sec{background:var(--ink);border-left:5px solid var(--acc);padding:13px 24px;}
+.sec h2{font-family:'Noto Serif TC',serif;color:#FFFDFA;font-size:14.5px;font-weight:700;letter-spacing:1px;}
+.pc{padding:22px 28px;}
+/* TYPO */
+h3.sh{font-family:'Noto Serif TC',serif;font-size:13px;font-weight:700;color:var(--ink3);border-left:3px solid var(--acc);padding-left:10px;margin:18px 0 8px;}
+h4.sh4{font-size:11.5px;font-weight:700;color:var(--accd);margin:13px 0 5px;}
+p.bt{font-size:12.5px;line-height:1.85;color:var(--ink2);margin-bottom:10px;}
+/* BADGE */
+.b{display:inline-block;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:700;white-space:nowrap;}
+.br{background:#F3DEDB;color:var(--red);}.bo{background:#F6E6CF;color:var(--org);}
+.bg{background:#DCE7D9;color:var(--grn);}.bt2{background:#D8E6E4;color:var(--teal);}
+.bb{background:var(--acc);color:#fff;}.bl{background:var(--soft);color:var(--accd);}
+/* INFO BOX */
+.ib{padding:10px 14px;border-radius:0 5px 5px 0;margin-bottom:13px;font-size:11.5px;line-height:1.75;}
+.ir{background:#FBF0EE;border-left:4px solid var(--red);}.io{background:#FCF4E8;border-left:4px solid var(--org);}
+.ig{background:#F1F6EF;border-left:4px solid var(--grn);}.ii{background:#F7F1E9;border-left:4px solid var(--acc);}
+/* TABLE */
+.dt{width:100%;border-collapse:collapse;margin:7px 0 14px;font-size:11.5px;}
+.dt th{background:var(--ink);color:#FFFDFA;font-weight:700;padding:7px 10px;text-align:left;font-size:11px;letter-spacing:.5px;}
+.dt td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55;}
+.dt tr:nth-child(even) td{background:var(--softer);}
+.dt tr.hl td{background:var(--accd);color:#fff;font-weight:700;}
+.dt tr.hl td b{color:#F3E6D2;}
+.dt tr.sr td{background:var(--soft);font-weight:700;color:var(--accd);font-size:11px;}
+/* REC LIST */
+.rl{list-style:none;margin:7px 0 13px;}
+.rl li{display:flex;gap:9px;padding:8px 12px;background:var(--softer);border-radius:5px;margin-bottom:5px;font-size:12px;line-height:1.65;border-left:3px solid var(--acc);}
+.rl .rn{font-weight:900;color:var(--accd);min-width:16px;}
+/* PRIORITY */
+.pri{display:inline-block;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:700;color:#fff;}
+.pc3{background:#9C4A40;}.ph2{background:var(--org);}.pm{background:var(--teal);}.pl2{background:var(--grn);}
+/* SIGNATURE */
+.agsig{display:flex;align-items:center;justify-content:center;gap:18px;padding:18px;background:var(--ink);border-radius:6px;margin-top:12px;}
+.agsig .sigmark{font-family:'Noto Serif TC',serif;font-weight:900;font-size:26px;letter-spacing:4px;color:#FFFDFA;flex-shrink:0;}
+.agsig .sigmark i{font-style:normal;color:var(--acc2);font-size:14px;letter-spacing:5px;display:block;margin-top:3px;}
+hr.dv{border:none;border-top:1px solid var(--line);margin:14px 0;}
+code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:10.5px;color:var(--accd);font-family:monospace;}
+/* SEED / REPLY */
+.seed{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:10px 0 16px;}
+.seed-h{background:var(--ink);color:#fff;padding:9px 14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;}
+.seed-h .t{font-family:'Noto Serif TC',serif;font-size:12.5px;font-weight:700;letter-spacing:1px;}
+.seed-h .m{font-size:9.5px;color:rgba(255,255,255,.65);}
+.seed-b{padding:14px 16px;background:#FFFDFA;}
+.seed-title{font-family:'Noto Serif TC',serif;font-size:13px;font-weight:700;color:var(--ink3);margin-bottom:9px;}
+.seed-b p{font-size:11.5px;line-height:1.9;color:var(--ink2);margin-bottom:8px;}
+.tag{display:inline-block;background:var(--soft);border:1px solid var(--acc);color:var(--accd);font-size:9.5px;font-weight:700;padding:1px 8px;border-radius:4px;margin-bottom:6px;}
+.reply{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);}
+.reply:last-child{border-bottom:none;}
+.rav{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--accd);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.rbody{flex:1;}
+.rname{font-size:10.5px;font-weight:700;color:var(--accd);}
+.rrole{font-size:9px;color:#fff;background:var(--teal);border-radius:3px;padding:0 5px;margin-left:6px;font-weight:700;}
+.rrole.seed{background:var(--org);}.rrole.real{background:var(--grn);}
+.rtext{font-size:11px;color:var(--ink2);line-height:1.65;margin-top:2px;}
+.note{font-size:10px;color:var(--muted);font-style:italic;margin-top:4px;}
+a{color:var(--accd);text-decoration:none;border-bottom:1px solid var(--line);}
+</style></head><body>
+<div class="wrap">
+
+<!-- 封面 -->
+<div class="page">
+  <div class="cv-stripe"></div>
+  <div class="cv-hero">
+    <div>
+      <div class="cv-rule"></div>
+      <div class="cv-eye">WORD-OF-MOUTH &nbsp;STRATEGY DECK</div>
+      <div class="cv-h1">NAAS 娜絲<br><span>口碑操作提案</span><br>聲量現況 × 內容策略</div>
+      <div class="cv-sub">品牌現況與機會・論壇社群高聲量範本解析<br>口碑切入策略・平台佈局・口碑內容文案示範</div>
+    </div>
+    <div class="cv-la">
+      <div class="cv-mark wm">NAAS<span class="zh">娜絲</span></div>
+      <div class="cv-tag">極緻肌妍 · 原潤肌力</div>
+    </div>
+  </div>
+  <div class="cv-band">
+    <div class="cv-st"><div class="stn">偏低</div><div class="stu">現況</div><div class="stl">論壇自然<br>討論度待建立</div></div>
+    <div class="cv-st"><div class="stn">3</div><div class="stu">大</div><div class="stl">品牌現況課題</div></div>
+    <div class="cv-st"><div class="stn">3</div><div class="stu">切角</div><div class="stl">差異化策略</div></div>
+    <div class="cv-st"><div class="stn">3</div><div class="stu">篇</div><div class="stl">口碑內容示範</div></div>
+    <div class="cv-st"><div class="stn">3</div><div class="stu">平台</div><div class="stl">PTT／Dcard／脆</div></div>
+  </div>
+  <div class="cv-meta">
+    <div class="cv-mi">主品牌<b>NAAS 娜絲（姿研國際股份有限公司）</b></div>
+    <div class="cv-mi">核心產品<b>光子多肽 PMT／PDRN 安瓶・面膜・精華</b></div>
+    <div class="cv-mi">目標族群<b>25–40 敏感肌保濕抗老 × 孕婦產後 × 準新娘</b></div>
+    <div class="cv-mi">文件性質<b>口碑操作提案（現況＋策略＋內容示範）</b></div>
+  </div>
+  <div class="cv-foot">
+    <p>※ 本文聲量描述為公開論壇手動側寫，正式提案將補件競品聲量對標數據</p>
+    <p>機密文件 · 僅供提案討論</p>
+  </div>
+</div>
+
+<!-- Page 1 -->
+<div class="page">
+  <div class="ph"><span>NAAS 娜絲｜口碑操作提案</span><span class="hwm wm">NAAS <i>娜絲</i></span></div>
+  <div class="sec"><h2>01 ｜ 品牌現況與機會</h2></div>
+  <div class="pc">
+    <p class="bt">NAAS 的處境可一句話概括：<b>產品力已被驗證、品牌聲量待建立、行銷模式有升級空間。</b>產品端已有皮膚科唐豪悅醫師研發諮詢、SGS 檢驗、孕婦哺乳可用等信任素材，但這些目前多停留在部落客體驗文，尚未轉化為可被搜尋、可被 AI 引用、可在社群被自然討論的口碑資產。</p>
+
+    <h3 class="sh">三大現況課題</h3>
+    <table class="dt">
+      <tr><th style="width:20%">課題</th><th style="width:44%">具體描述</th><th>市場觀察</th></tr>
+      <tr><td><span class="pri pc3">課題一</span><br><b>品牌信任待建立</b></td><td>品牌知名度仍在成長期，於新娘／拍婚紗等場景，消費者對相對小眾的品牌會較謹慎，需要醫師、SGS、成分透明來建立第一層信任</td><td>市場普遍現象：新人對婚紗搭售的小眾安瓶較有戒心，傾向選擇查得到資訊、有背書的品牌</td></tr>
+      <tr><td><span class="pri ph2">課題二</span><br><b>社群聲量待開發</b></td><td>目前論壇主動討論較少，正向內容多為部落客體驗文，缺乏可被動承接搜尋與自然討論的社群口碑層</td><td>消費者做功課時習慣先 Google／爬 Dcard，若搜尋無自然討論，易流失至有聲量的競品</td></tr>
+      <tr><td><span class="pri pm">課題三</span><br><b>成分價值傳遞不到位</b></td><td>「光子多肽」是品牌自造詞，消費者多半看不懂它其實＝多種胜肽（與當紅 PDRN／胜肽抗老同源），導致核心成分的差異化價值在傳播中被稀釋、說不清楚</td><td>市場觀察：消費者做功課會搜尋「胜肽」「PDRN」「術後修護」等成分關鍵字，自造詞若不翻譯成通用語彙，等於放掉這些高意圖流量</td></tr>
+    </table>
+
+    <h3 class="sh">核心使用情境（口碑要承接的真實需求）</h3>
+    <ul class="rl">
+      <li><span class="rn">①</span><b>孕期／產後安心保養</b>——荷爾蒙變化膚況不穩，找「孕婦也能用」的溫和保濕，最在意成分安全</li>
+      <li><span class="rn">②</span><b>婚前急救定妝</b>——婚期倒數三個月密集保養、婚禮當天定妝，怕踩雷只敢用驗證過的</li>
+      <li><span class="rn">③</span><b>換季敏感肌救急</b>——泛紅脫皮時的高保濕急救安瓶需求</li>
+      <li><span class="rn">④</span><b>醫美術後修護</b>——雷射／療程後的溫和保濕修護，連結 PDRN／胜肽「術後可用」趨勢</li>
+    </ul>
+
+    <div class="ib ig"><b>策略含義：</b>課題二（社群聲量待開發）對品牌其實是利多——代表沒有歷史輿情包袱，是「從零建立正向聲量」的乾淨起點。而課題一（信任）與課題三（成分認知）能用同一套口碑內容一次解決：以醫師背書建立信任、以成分教育翻譯「光子多肽」，讓品牌價值被聽懂、被搜尋、被推薦。</div>
+  </div>
+  <div class="pf">NAAS 娜絲 ｜ 口碑操作提案 ｜ 第 1 頁</div>
+</div>
+
+<!-- Page 2 -->
+<div class="page">
+  <div class="ph"><span>NAAS 娜絲｜口碑操作提案</span><span class="hwm wm">NAAS <i>娜絲</i></span></div>
+  <div class="sec"><h2>02 ｜ 已驗證高聲量範本（Dcard 實測數據）</h2></div>
+  <div class="pc">
+    <p class="bt">以下為 Dcard 美妝板「實際高互動」且與 NAAS 客群高度相關的代表貼文。互動數為逐篇調閱貼文頁面後取得之公開數據（愛心＝按讚數、留言＝回覆數），<b>僅收錄真正跑出聲量的內容</b>，作為 NAAS 口碑內容的格式依據。</p>
+
+    <table class="dt">
+      <tr><th style="width:30%">代表範本</th><th style="width:16%">互動（已驗證）</th><th style="width:24%">與 NAAS 關聯</th><th>為何跑出聲量</th></tr>
+      <tr><td><a href="https://www.dcard.tw/f/makeup/p/233035267">準備當伴娘，救急安瓶保養分享</a></td><td><b>530</b> 愛心<br><b>44</b> 留言</td><td><span class="b bb">新娘／安瓶</span><br>保濕・緊緻，NAAS 核心場景</td><td>真實婚禮急救情境＋安瓶知識教育，正中準新娘／伴娘的時間壓力痛點</td></tr>
+      <tr><td><a href="https://www.dcard.tw/f/makeup/p/241081777">11 款精華液 PK 賽評比</a></td><td><b>1,496</b> 愛心<br><b>126</b> 留言</td><td><span class="b bb">保濕評比</span><br>精華／安瓶評比格式</td><td>每款以「保濕度／修護感／使用頻率」評分＋「我的蜜糖可能是你的毒藥」誠實免責，評比格式的聲量天花板</td></tr>
+      <tr><td><a href="https://www.dcard.tw/f/makeup/p/233829766">敏感痘肌評比：10 瓶到底哪個好用</a></td><td><b>820</b> 愛心<br><b>54</b> 留言</td><td><span class="b bb">敏感肌</span><br>敏感肌評比</td><td>皮膚科警訊痛點開場＋第三方認證對照表，敏感肌族群高度共鳴與收藏</td></tr>
+    </table>
+
+    <div class="ib ig"><b>聲量規律（這是 NAAS 該抄的格式）：</b>真正破 500～1,500 愛心的，幾乎都是「<b>評比／清單／真實情境急救</b>」這三種格式，而非單品業配。對 NAAS 的直接啟示——讓品牌出現在「敏感肌保濕安瓶評比」「準新娘急救安瓶清單」這類內容中，比單獨吹捧單品更容易跑出聲量。</div>
+
+    <h3 class="sh">同板高聲量參考（同樣已見公開互動數）</h3>
+    <table class="dt">
+      <tr><th style="width:54%">貼文</th><th>互動（公開可見）</th><th>類型</th></tr>
+      <tr><td>酒糟敏感肌必看！23 款醫美專櫃開架保養大集合</td><td>577 愛心・83 留言</td><td>敏感肌・大集合</td></tr>
+      <tr><td>那些我從專櫃跳槽開架的彩妝品項們</td><td>492 愛心・78 留言</td><td>討論・跳槽清單</td></tr>
+      <tr><td>混乾女孩的保濕救星們・持續回購愛用</td><td>高互動回購清單</td><td>保濕・愛用清單</td></tr>
+    </table>
+
+    <h3 class="sh">脆 Threads ｜ 內容格式參考（連結）</h3>
+    <div class="ib io"><b>數據說明：</b>脆的讚／回覆數需登入平台後台或 KEYPO 才能精確取得，無法如 Dcard 逐則公開驗證。以下提供可參考的脆內容格式與貼文連結，<b>互動數待 KEYPO 後台匯出補上</b>。</div>
+    <table class="dt">
+      <tr><th style="width:34%">脆貼文</th><th style="width:18%">格式</th><th>對 NAAS 的參考價值</th></tr>
+      <tr><td><a href="https://www.threads.com/@bolow85/post/DSujRJSgauu">@bolow85 OLAY 胜肽系列真實心得</a></td><td><span class="b bt2">成分拆解</span></td><td>逐款列「多種胜肽」（肌肽、五胜肽、六胜肽…）＋適合年齡，NAAS「光子多肽＝多胜肽」可直接套此敘事</td></tr>
+      <tr><td><a href="https://www.threads.com/@bolow85/post/C90IFVjT-_S">@bolow85 維C精華 A/B/C 評測</a></td><td><span class="b bt2">成分教室</span></td><td>「老師上課」人設把產品拆 A/B/C，記憶點高、可連載養粉</td></tr>
+      <tr><td><a href="https://www.threads.com/@smalldeer.studio/post/DHEBq1PTEVM">@smalldeer 油肌精華情境短文</a></td><td><span class="b bt2">痛點短鉤</span></td><td>一句膚況痛點＋「用掉三罐膚況穩定」，短、口語、可信的素人感</td></tr>
+      <tr><td><a href="https://www.threads.com/@skineed.tw/post/C_jrQbozuOz">@skineed VT微針精華安全質疑</a></td><td><span class="b bt2">安全議題</span></td><td>「不知名／當紅成分安不安全」討論，正是 NAAS 用醫師研發＋SGS 破解的切入點</td></tr>
+    </table>
+    <div class="ib ii"><b>脆的操作重點：</b>內文是話題引子，產品交流發生在留言互動。NAAS 適合經營「成分分享」「準新娘日記」型內容帳號，以成分教育與情境共鳴建立信任。脆的競品聲量對標待 KEYPO 數據補件。</div>
+  </div>
+  <div class="pf">NAAS 娜絲 ｜ 口碑操作提案 ｜ 第 2 頁</div>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+  <div class="ph"><span>NAAS 娜絲｜口碑操作提案</span><span class="hwm wm">NAAS <i>娜絲</i></span></div>
+  <div class="sec"><h2>03 ｜ 口碑切入策略（差異化三切角）</h2></div>
+  <div class="pc">
+    <p class="bt">策略核心為「差異化切入」：扣合市場既有的真實需求與顧慮（小眾品牌的信任建立、孕期用品的安全焦慮、購買體驗的自主性），自然轉化為對 NAAS 差異點的認同。建議三條切角：</p>
+
+    <h3 class="sh">切角一｜「醫師研發・孕婦也能用」的安心安瓶</h3>
+    <table class="dt">
+      <tr><td style="width:18%"><b>受眾</b></td><td>孕婦／產後媽咪、敏感肌、準新娘</td></tr>
+      <tr><td><b>需求</b></td><td>孕期不敢亂換保養品、新娘希望用有把握的品牌</td></tr>
+      <tr><td><b>轉化</b></td><td>以皮膚科醫師研發諮詢＋SGS＋成分透明（胜肽／玻尿酸／神經醯胺）建立信任，把「相對小眾」轉成「小眾但有專業背書」</td></tr>
+      <tr class="hl"><td><b>護城河</b></td><td><b>醫師背書＋孕婦場景的雙重信任，競品難以短期複製</b></td></tr>
+    </table>
+
+    <h3 class="sh">切角二｜光子多肽＝多胜肽，連結 PDRN／胜肽抗老趨勢</h3>
+    <table class="dt">
+      <tr><td style="width:18%"><b>受眾</b></td><td>25–40 抗老保濕、成分控、追趨勢的保養族</td></tr>
+      <tr><td><b>需求</b></td><td>PDRN／胜肽當紅但多被國際大牌佔據話題，台灣本土選項討論度低</td></tr>
+      <tr><td><b>轉化</b></td><td>用「成分教室」內容把 NAAS 的「光子多肽」翻譯成消費者好懂的「多種胜肽抗老」，連結趨勢關鍵字，提升被搜尋與被 AI 引用機率</td></tr>
+      <tr class="hl"><td><b>護城河</b></td><td><b>本土＋中價位＋孕婦可用，避開與國際大牌正面價格戰</b></td></tr>
+    </table>
+
+    <h3 class="sh">切角三｜PDRN 術後修護 × 換季敏感肌急救安瓶</h3>
+    <table class="dt">
+      <tr><td style="width:18%"><b>受眾</b></td><td>醫美術後肌、換季泛紅脫皮的敏感肌、屏障受損族群</td></tr>
+      <tr><td><b>需求</b></td><td>雷射／做臉後泛紅脫皮、換季救急，需要溫和又高保濕的修護安瓶</td></tr>
+      <tr><td><b>轉化</b></td><td>切入「術後修護／敏感肌安瓶評比」這類<b>已驗證高聲量</b>的內容主題（敏感肌評比 820 愛心、術後保養集合 577 愛心），讓 NAAS 自然出現在急救清單中；PDRN 本就是醫美術後修護的代表成分，敘事高度可信</td></tr>
+      <tr class="hl"><td><b>護城河</b></td><td><b>「孕婦可用」＝最溫和等級的背書，天然適配最敏感的術後／敏感族群，溫和度本身就是說服力</b></td></tr>
+    </table>
+
+    <h3 class="sh">平台佈局分工</h3>
+    <table class="dt">
+      <tr><th>平台</th><th>主攻議題</th><th>內容格式</th><th>角色</th></tr>
+      <tr><td><b>Dcard 美妝</b></td><td>保濕安瓶／新娘急救／敏感肌</td><td>請益、評比、開箱</td><td>主戰場・帶討論</td></tr>
+      <tr><td><b>PTT BeautySalon／GetMarry</b></td><td>產後保濕、新娘安瓶挑選</td><td>心得分享、請益</td><td>建立理性可信背書</td></tr>
+      <tr><td><b>Threads（脆）</b></td><td>光子多肽成分教室、孕婦可用</td><td>人設短文＋社群互動</td><td>連結趨勢・經營人設・導流</td></tr>
+      <tr><td><b>媽咪拜／BabyHome</b></td><td>孕期保養安心</td><td>體驗分享</td><td>輔攻・孕婦場景</td></tr>
+    </table>
+    <div class="ib io"><b>合規說明：</b>所有口碑內容僅描述「保濕、膚感、服貼、膚況穩定的個人感受」與「醫師研發諮詢、SGS、孕婦哺乳可用」等可佐證事實，<b>不涉及醫療效能、療效、絕對美白／抗皺等違反化粧品廣告規範字眼</b>，正式發布前皆經法規複核，確保品牌零風險。</div>
+  </div>
+  <div class="pf">NAAS 娜絲 ｜ 口碑操作提案 ｜ 第 3 頁</div>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+  <div class="ph"><span>NAAS 娜絲｜口碑操作提案</span><span class="hwm wm">NAAS <i>娜絲</i></span></div>
+  <div class="sec"><h2>04 ｜ 口碑內容文案示範</h2></div>
+  <div class="pc">
+    <p class="bt">以下三篇為各平台口碑內容的文案調性示範，呈現切入角度與語氣。共通原則：真實素人口吻、先帶膚況情境再連結產品、誠實呈現感受、品牌不浮誇露出，以可信度為優先。</p>
+
+    <div class="seed">
+      <div class="seed-h"><span class="t">內容示範 A ｜ Dcard 美妝</span><span class="m">切角一・準新娘／敏感肌</span></div>
+      <div class="seed-b">
+        <span class="tag">#請益</span>
+        <div class="seed-title">準新娘倒數三個月，敏感肌保濕安瓶選誰好…（內有選手）</div>
+        <p>哈囉大家～我是混合偏乾的敏感肌，換季兩頰就脫皮泛紅😭 距離婚禮剩三個月，上次試妝被婚祕說我臉太乾要我做好保濕，整個慌張。</p>
+        <p>平常很懶只擦化妝水＋乳液，但婚前真的想認真養一下，尤其想找一瓶婚禮當天可以當定妝、平常又能天天擦的保濕安瓶。爬了好多文還是選擇障礙，附上我的口袋清單：</p>
+        <p>1️⃣ 蘭蔻 小黑安瓶－大家都推，但冬天好像不夠力？<br>
+        2️⃣ Torriden 5D 玻尿酸安瓶－平價水感，怕保濕度不夠撐一整天<br>
+        3️⃣ 娜絲 NAAS 光子多肽安瓶－朋友結婚時用的，說皮膚科醫師有參與研發、孕婦也能用，但我還想多看一些使用心得<br>
+        4️⃣ 多容安舒緩精華－主打舒緩，但比較像乳液不是安瓶</p>
+        <p>主要考量：①敏感肌不刺激 ②上妝服貼不卡粉 ③最好成分安全（之後可能備孕）。預算還好，重點是不要踩雷🥲</p>
+        <p>有用過上面任一款的水水可以分享一下嗎～想多聽真實心得再決定🙏</p>
+      </div>
+    </div>
+
+    <div class="seed">
+      <div class="seed-h"><span class="t">內容示範 B ｜ PTT BeautySalon</span><span class="m">切角一・產後保濕</span></div>
+      <div class="seed-b">
+        <span class="tag">[心得]</span>
+        <div class="seed-title">[心得] 產後膚況崩壞，意外回購的保濕安瓶</div>
+        <p>各位大大好，小妹生完老大之後膚況直接崩盤，兩頰乾到脫皮、下巴狂冒粉刺，孕期明明很認真保養還是這樣QQ 餵奶又沒什麼自己的時間，所以保養一定要快狠準。</p>
+        <p>試過幾罐開架精華都還好，後來朋友給我一支娜絲的光子多肽安瓶（聽說皮膚科醫師有參與研發、哺乳期也能用），原本沒抱太大期待。結果意外滿保濕的，質地偏草本味不是花香（我反而加分），早上濕敷一下再上妝比較服貼，下巴粉刺也有比較少。</p>
+        <p>缺點老實說：容量偏小，一瓶用得有點快，希望之後能推大容量裝。</p>
+        <p>想問版上有沒有人也用過？或是有推薦「孕哺期可用、保濕又好上妝」的安瓶？想多比較幾支再決定要不要回購，謝謝大家🙏</p>
+      </div>
+    </div>
+
+    <div class="seed">
+      <div class="seed-h"><span class="t">內容示範 C ｜ Threads（脆）</span><span class="m">切角二・胜肽趨勢・成分教室</span></div>
+      <div class="seed-b">
+        <span class="tag">人設：成分分享帳號</span>
+        <div class="seed-title">光子多肽到底是什麼？一分鐘成分小教室</div>
+        <p>最近一直被問「光子多肽」到底是什麼，今天當小老師講一下 ✋<br>
+        說穿了它就是<b>一組多胜肽</b>（藍銅胜肽、寡胜肽、三胜肽、六胜肽…），跟現在很紅的 PDRN、胜肽抗老是同一條路線——主要做保濕＋讓膚感比較彈潤。</p>
+        <p>胜肽這類成分溫和度通常比 A 醇、酸類友善，所以孕期、哺乳期、敏感肌想保養又不敢亂擦的人會偏好它。</p>
+        <p>我自己孕期就是走「胜肽保濕」這條路活下來的🥹 你們孕期／敏感期都擦什麼牌子的胜肽安瓶？留言區交流一下📒</p>
+      </div>
+    </div>
+    <div class="ib ii"><b>說明：</b>以上為內容調性示範，實際執行時將依品牌素材、時事話題與平台規範客製，每篇內容皆於發布前經品牌端確認與法規複核。</div>
+  </div>
+  <div class="pf">NAAS 娜絲 ｜ 口碑操作提案 ｜ 第 4 頁</div>
+</div>
+
+<!-- Page 5 -->
+<div class="page">
+  <div class="ph"><span>NAAS 娜絲｜口碑操作提案</span><span class="hwm wm">NAAS <i>娜絲</i></span></div>
+  <div class="sec"><h2>05 ｜ 內容調性原則 與 下一步</h2></div>
+  <div class="pc">
+    <h3 class="sh">口碑內容五大原則</h3>
+    <ul class="rl">
+      <li><span class="rn">①</span><b>真實感優先</b>：素人口吻、先講膚況與情境再連結產品，避免廣告腔</li>
+      <li><span class="rn">②</span><b>誠實揭露</b>：適度呈現產品優缺點，有缺點的內容反而更可信、更耐看</li>
+      <li><span class="rn">③</span><b>並列比較</b>：把 NAAS 放進真實競品中中立比較，由消費者自行判斷，不單獨吹捧</li>
+      <li><span class="rn">④</span><b>趨勢連結</b>：扣 PDRN／胜肽抗老等熱門話題，提升被搜尋與被 AI 引用機率</li>
+      <li><span class="rn">⑤</span><b>法規合規</b>：僅描述保濕、膚感等個人感受與可佐證事實，全程不涉療效</li>
+    </ul>
+
+    <h3 class="sh">理想社群討論氛圍示意</h3>
+    <p class="bt">經一段時間經營後，期望在目標議題下形成如下的自然、互助式討論氛圍（以下為示意）：</p>
+    <div class="seed"><div class="seed-b">
+      <div class="reply"><div class="rav">a</div><div class="rbody"><div class="rname">Dcard 網友</div><div class="rtext">小黑安冬天真的不夠力＋1，新娘的話其實新祕技術好比較重要啦～</div></div></div>
+      <div class="reply"><div class="rav">b</div><div class="rbody"><div class="rname">Dcard 網友</div><div class="rtext">我婚前也是敏感肌，娜絲那支我朋友婚禮用過，她推薦的點是孕婦哺乳可以用所以成分相對溫和，保濕跟上妝服貼我覺得 OK，缺點是容量偏小～</div></div></div>
+      <div class="reply"><div class="rav">c</div><div class="rbody"><div class="rname">Dcard 網友</div><div class="rtext">備孕中胜肽類我婦產科醫生說可以，A 醇酸類先停比較保險</div></div></div>
+      <div class="reply"><div class="rav">d</div><div class="rbody"><div class="rname">Dcard 網友</div><div class="rtext">Torriden 水感但我覺得要疊兩層才夠，乾肌的話可能不夠力</div></div></div>
+    </div></div>
+    <div class="ib ig"><b>價值：</b>這類自然討論一旦累積，會成為消費者搜尋「保濕安瓶」「孕婦保養」「新娘安瓶」時被動承接的口碑資產，長期可被搜尋引擎與 AI 引用，是品牌的長期數位資產。</div>
+
+    <h3 class="sh">下一步</h3>
+    <div class="ib ii">本提案方向確認後，將接續產出 <b>①完整版口碑操作計畫</b>（含競品聲量對標、SWOT 分析、4 週執行時程、KPI 框架與報價）<b>②內容素材排程</b>（依品牌行銷檔期與時事話題客製）。</div>
+
+    <div class="agsig">
+      <div class="sigmark wm">NAAS<i>娜絲</i></div>
+      <div>
+        <div style="color:#FFFDFA;font-size:12px;font-weight:700;letter-spacing:1px;">NAAS 娜絲 ｜ 口碑操作提案</div>
+        <div style="color:rgba(255,255,255,.5);font-size:10.5px;margin-top:4px;">文件日期：2026年06月30日　｜　機密文件，僅供提案討論</div>
+      </div>
+    </div>
+  </div>
+  <div class="pf">NAAS 娜絲 ｜ 口碑操作提案 ｜ 第 5 頁</div>
+</div>
+
+</div></body></html>
